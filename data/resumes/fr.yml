@@ -20,13 +20,13 @@ profile:
 availability: Remote / déplacements France & Europe
 
 highlights:
-  - value: "27 ans"
+  - value: "28 ans"
     label: "d'expérience"
     detail: "développement, architecture, platform engineering, advocacy"
 
-  - value: "77"
+  - value: "87"
     label: "talks en conférence"
-    detail: "en 4 ans, circuit européen Java & IA / cloud"
+    detail: "en 5 ans, circuit européen Java & IA / cloud"
 
   - value: "100+"
     label: "articles techniques"
@@ -36,9 +36,9 @@ highlights:
     label: "développeuses & développeurs sur mes plateformes"
     detail: "socles et CI/CD sur plus de 100 applications"
 
-  - value: "70"
+  - value: "72"
     label: "meetups organisés"
-    detail: "TADx, 7 ans"
+    detail: "TADx, 8 ans"
 
 sections:
   - title: Expériences professionnelles
@@ -50,7 +50,7 @@ sections:
           OVHcloud (Paris, remote) _IA · Cloud native · Java · Python · Docker · Kubernetes_
 
           - Lead d'une équipe DevRel de 3 personnes pendant 2 ans : encadrement, stratégie d'équipe, budget annuel, onboarding d'un nouvel entrant.
-          - **77 talks** en 4 ans (~19/an) dans plus de 30 conférences (Devoxx France, UK, Belgique, Voxxed Days Zurich, DevFest Nantes). Audience maximale : 500 personnes. 
+          - **87 talks** en 5 ans (~17/an) dans plus de 30 conférences (Devoxx France, UK, Belgique, Voxxed Days Zurich, DevFest Nantes). Audience maximale : 500 personnes. 
           - Plus de **100 articles techniques** : blog personnel, guides officiels produit, magazine Programmez. Publications atteignant régulièrement ~1 000 interactions professionnelles.
           - Intégration et référencement des produits IA OVHcloud dans les principaux outils et frameworks de l'écosystème, dont Docker Model Runner et LangChain4j : relation directe avec les équipes de ces produits, tests des versions préliminaires, remontée de bugs, tutoriels avec code.
           - Premier utilisateur interne des produits IA avant mise sur le marché : détection et remontée aux PM/PO des défauts d'API avant exposition publique.
@@ -59,8 +59,8 @@ sections:
       - header: "Communauté & production publique"
         title: ""
         content:  |
-          - **[TADx](https://www.tadx.fr/)** : Co-fondateur du meetup tech de Tours. **70 éditions en 7 ans**, 20 à 30 participants par édition.
-          - **Tranches de Tech** : Co-animateur du podcast technique mensuel. 30 épisodes.
+          - **[TADx](https://www.tadx.fr/)** : Co-fondateur du meetup tech de Tours. **72 éditions en 8 ans**, 20 à 30 participants par édition.
+          - **Tranches de Tech** : Co-animateur du podcast technique mensuel. 33 épisodes.
           - **[Blog technique](https://philippart-s.github.io/blog)**
           - **[Talks](https://philippart-s.github.io/blog/conferences/)**
 
